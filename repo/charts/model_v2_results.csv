@@ -1,0 +1,5 @@
+Model,ROC-AUC,Avg precision,Brier score
+Logistic regression,0.477,0.945,0.238
+Random forest,0.568,0.961,0.152
+Gradient boosting,0.555,0.956,0.149
+Baseline (train prevalence),0.5,0.948,0.094
